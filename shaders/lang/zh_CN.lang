@@ -1,0 +1,16 @@
+screen.LIGHTING=光照与阴影
+screen.ATMOSPHERE=大气与雾气
+screen.WATER=水体效果
+screen.POST=后期处理
+
+option.SHADOW_MAP_RESOLUTION=阴影分辨率
+option.SUN_PATH_ROTATION=太阳轨迹倾角
+option.ENABLE_GI=全局光照（开发预留）
+option.ENABLE_CLOUDS=云层效果（开发预留）
+option.ENABLE_HEIGHT_FOG=高度雾
+option.WATER_ABSORPTION=水体吸收强度
+option.EXPOSURE=曝光度
+
+profile.LOW=低配
+profile.MEDIUM=均衡
+profile.HIGH=高画质

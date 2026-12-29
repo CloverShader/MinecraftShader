@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+._*
+
+# Build / package outputs
+dist/
+*.zip
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs / temporary files
+*.log
+*.tmp
+
+# Compiled native lab binaries
+lab/lab_renderer
+lab/extract_palette

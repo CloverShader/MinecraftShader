@@ -1,0 +1,16 @@
+screen.LIGHTING=Lighting & Shadows
+screen.ATMOSPHERE=Atmosphere & Fog
+screen.WATER=Water
+screen.POST=Post Processing
+
+option.SHADOW_MAP_RESOLUTION=Shadow Resolution
+option.SUN_PATH_ROTATION=Sun Path Angle
+option.ENABLE_GI=Global Illumination (WIP)
+option.ENABLE_CLOUDS=Clouds (WIP)
+option.ENABLE_HEIGHT_FOG=Height Fog
+option.WATER_ABSORPTION=Water Absorption
+option.EXPOSURE=Exposure
+
+profile.LOW=Low
+profile.MEDIUM=Medium
+profile.HIGH=High
